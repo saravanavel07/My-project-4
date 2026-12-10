@@ -1,10 +1,10 @@
 <div align="center">
 
-# My Project 4
+# NebulaDocs
 
-### A polished documentation starter built with Astro and Starlight
+### A cosmic documentation experience built with Astro and Starlight
 
-[![Animated project banner](https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0891b2&height=190&section=header&text=My%20Project%204&fontSize=48&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Guides%20%E2%80%A2%20Reference%20%E2%80%A2%20Documentation&descAlignY=60&descSize=16)](https://github.com/saravanavel07/My-project-4)
+[![NebulaDocs animated banner](https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:1e1b4b,70:312e81,100:0891b2&height=210&section=header&text=NebulaDocs&fontSize=58&fontColor=f8fafc&animation=twinkling&fontAlignY=38&desc=Explore%20knowledge%20beyond%20the%20ordinary&descAlignY=62&descSize=18)](https://github.com/saravanavel07/My-project-4)
 
 [![Built with Starlight](https://astro.badges.dev/built-with-starlight.svg)](https://starlight.astro.build/)
 [![Astro 5](https://img.shields.io/badge/Astro-5-BC52EE?logo=astro&logoColor=white)](https://astro.build/)
@@ -15,9 +15,9 @@
 
 ---
 
-## ✨ About the project
+## ✨ About NebulaDocs
 
-A clean, responsive foundation for publishing guides and reference material. This repository starts from the [Astro Starlight](https://starlight.astro.build/) template and includes a splash-style welcome page, an example guide, and an example reference page—ready for your own documentation.
+NebulaDocs is a clean, responsive documentation foundation for publishing guides, tutorials, and reference material. It launches from the [Astro Starlight](https://starlight.astro.build/) ecosystem and includes a splash-style welcome page, an example guide, and an example reference page—ready to become your own knowledge universe.
 
 ## 🧊 Technology stack
 
@@ -27,25 +27,25 @@ A clean, responsive foundation for publishing guides and reference material. Thi
 
 </div>
 
-| Technology | Role in this project |
+| Technology | Role in NebulaDocs |
 | --- | --- |
 | [Astro 5](https://astro.build/) | Static-site framework and development/build tooling. |
-| [Starlight](https://starlight.astro.build/) | Documentation theme, layouts, navigation, and built-in documentation features. |
-| Markdown + MDX | Authoring formats; MDX also supports JSX components such as Starlight's `Card` and `CardGrid`. |
-| TypeScript | Used by the Starlight content-collection configuration. |
+| [Starlight](https://starlight.astro.build/) | Documentation theme, layouts, navigation, search-ready structure, and built-in documentation features. |
+| Markdown + MDX | Page authoring formats; MDX supports JSX components such as `Card` and `CardGrid`. |
+| TypeScript | Powers the Starlight content-collection configuration. |
 | [Sharp](https://sharp.pixelplumbing.com/) | Image-processing dependency used by Astro. |
 
 ## 📁 Project structure
 
 | Path | Purpose |
 | --- | --- |
-| `src/content/docs/index.mdx` | Splash-style welcome page, with Starlight cards. |
+| `src/content/docs/index.mdx` | Splash-style NebulaDocs welcome page with Starlight cards. |
 | `src/content/docs/guides/` | Task-oriented documentation pages. |
 | `src/content/docs/reference/` | Concise reference documentation. |
-| `src/content.config.ts` | Registers the docs collection, loader, and schema. |
-| `src/assets/` | Source assets used within pages. |
-| `public/` | Static files served as-is, including the site favicon. |
-| `astro.config.mjs` | Site title, sidebar groups, navigation, and Starlight configuration. |
+| `src/content.config.ts` | Registers the documentation collection, loader, and schema. |
+| `src/assets/` | Source images and assets used within pages. |
+| `public/` | Static files served directly, including the favicon. |
+| `astro.config.mjs` | Site title, sidebar, navigation, and Starlight configuration. |
 | `package.json` | Project scripts and dependencies. |
 | `tsconfig.json` | TypeScript configuration. |
 
@@ -56,10 +56,15 @@ A clean, responsive foundation for publishing guides and reference material. Thi
 - [Node.js](https://nodejs.org/) (a current supported LTS release is recommended)
 - npm
 
-### Install and run
+### Install dependencies
 
 ```sh
 npm install
+```
+
+### Start development
+
+```sh
 npm run dev
 ```
 
@@ -86,7 +91,7 @@ The production site is generated in `dist/`.
 
 ## 📝 Add documentation
 
-Create `.md` or `.mdx` pages under `src/content/docs/`. Starlight turns these files into documentation routes. For example:
+Create `.md` or `.mdx` pages under `src/content/docs/`. Starlight converts them into documentation routes:
 
 ```text
 src/content/docs/
@@ -97,12 +102,13 @@ src/content/docs/
     └── configuration.md
 ```
 
-Update the sidebar in `astro.config.mjs` when adding or reorganizing navigation. Put imported images in `src/assets/`; place files that should be served directly in `public/`.
+Update `astro.config.mjs` when adding or reorganizing navigation. Put imported images in `src/assets/` and directly served files in `public/`.
 
 ## 📚 Learn more
 
 - [Astro documentation](https://docs.astro.build/)
 - [Starlight documentation](https://starlight.astro.build/)
+- [MDX documentation](https://mdxjs.com/)
 - [Markdown guide](https://www.markdownguide.org/)
 
 ## License
@@ -113,8 +119,8 @@ No license is currently specified. Add a `LICENSE` file if you want to make reus
 
 <div align="center">
 
-Made with **Astro + Starlight** · [View the repository](https://github.com/saravanavel07/My-project-4)
+**NebulaDocs** · Built with Astro + Starlight · [View the repository](https://github.com/saravanavel07/My-project-4)
 
 </div>
 
-> **Animation note:** GitHub README rendering does not run custom CSS or JavaScript, so true live particle effects and glass-blur styling cannot be applied directly to the page. This README uses an animated banner and original technology logos for a lively, glossy-inspired presentation instead.
+> **Display note:** GitHub README rendering cannot execute custom CSS or JavaScript. This README uses an animated external banner and original technology logos while remaining fully compatible with GitHub Markdown.
