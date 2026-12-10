@@ -1,55 +1,65 @@
-# My-project-4
+<div align="center">
 
-A documentation website built with **Astro** and **Starlight**. It provides a clean, responsive foundation for publishing guides and reference material using Markdown and MDX.
+# My Project 4
+
+### A polished documentation starter built with Astro and Starlight
+
+[![Animated project banner](https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0891b2&height=190&section=header&text=My%20Project%204&fontSize=48&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Guides%20%E2%80%A2%20Reference%20%E2%80%A2%20Documentation&descAlignY=60&descSize=16)](https://github.com/saravanavel07/My-project-4)
 
 [![Built with Starlight](https://astro.badges.dev/built-with-starlight.svg)](https://starlight.astro.build/)
+[![Astro 5](https://img.shields.io/badge/Astro-5-BC52EE?logo=astro&logoColor=white)](https://astro.build/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-configured-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Markdown & MDX](https://img.shields.io/badge/Content-Markdown%20%2B%20MDX-111827?logo=markdown&logoColor=white)](https://mdxjs.com/)
 
-## Project overview
+</div>
 
-This repository is currently based on the Starlight starter template. It includes a splash-style welcome page, an example guide, and an example reference page that you can replace with content for your project.
+---
 
-## Technology stack
+## ✨ About the project
 
-- **Astro 5** — static site framework and development/build tooling.
-- **Astro Starlight** — documentation theme, layouts, navigation, and built-in documentation features.
-- **Markdown and MDX** — authoring formats for documentation pages; MDX also allows JSX components such as Starlight's `Card` and `CardGrid`.
-- **TypeScript** — used for the Starlight content collection configuration.
-- **Sharp** — image processing dependency used by Astro.
+A clean, responsive foundation for publishing guides and reference material. This repository starts from the [Astro Starlight](https://starlight.astro.build/) template and includes a splash-style welcome page, an example guide, and an example reference page—ready for your own documentation.
 
-## Components and structure
+## 🧊 Technology stack
+
+<div align="center">
+
+[![Astro, JavaScript, TypeScript, Markdown](https://skillicons.dev/icons?i=astro,js,ts,md&perline=4)](https://skillicons.dev)
+
+</div>
+
+| Technology | Role in this project |
+| --- | --- |
+| [Astro 5](https://astro.build/) | Static-site framework and development/build tooling. |
+| [Starlight](https://starlight.astro.build/) | Documentation theme, layouts, navigation, and built-in documentation features. |
+| Markdown + MDX | Authoring formats; MDX also supports JSX components such as Starlight's `Card` and `CardGrid`. |
+| TypeScript | Used by the Starlight content-collection configuration. |
+| [Sharp](https://sharp.pixelplumbing.com/) | Image-processing dependency used by Astro. |
+
+## 📁 Project structure
 
 | Path | Purpose |
 | --- | --- |
-| `src/content/docs/index.mdx` | Welcome/splash page. Uses Starlight's `Card` and `CardGrid` components to show next steps. |
-| `src/content/docs/guides/` | Task-oriented documentation pages. Includes an example guide. |
-| `src/content/docs/reference/` | Concise reference documentation. Includes an example reference page. |
-| `src/content.config.ts` | Registers the Starlight docs content collection, loader, and schema. |
-| `src/assets/` | Source assets used within pages; currently contains the welcome-page image. |
+| `src/content/docs/index.mdx` | Splash-style welcome page, with Starlight cards. |
+| `src/content/docs/guides/` | Task-oriented documentation pages. |
+| `src/content/docs/reference/` | Concise reference documentation. |
+| `src/content.config.ts` | Registers the docs collection, loader, and schema. |
+| `src/assets/` | Source assets used within pages. |
 | `public/` | Static files served as-is, including the site favicon. |
-| `astro.config.mjs` | Configures Astro, Starlight's site title, sidebar groups, and navigation. |
+| `astro.config.mjs` | Site title, sidebar groups, navigation, and Starlight configuration. |
 | `package.json` | Project scripts and dependencies. |
 | `tsconfig.json` | TypeScript configuration. |
 
-### Starlight UI components currently used
+## 🚀 Get started
 
-The home page imports and renders `Card` and `CardGrid` from `@astrojs/starlight/components`. Starlight also provides the overall documentation interface, including page layout and the configured Guides and Reference navigation. No separate custom React/Vue component library is configured in the project at this time.
-
-## Getting started
-
-### Prerequisites
+### Requirements
 
 - [Node.js](https://nodejs.org/) (a current supported LTS release is recommended)
 - npm
 
-### Install dependencies
+### Install and run
 
 ```sh
 npm install
-```
-
-### Start the local development server
-
-```sh
 npm run dev
 ```
 
@@ -64,7 +74,7 @@ npm run preview
 
 The production site is generated in `dist/`.
 
-## Available commands
+## 🛠️ Available commands
 
 | Command | Description |
 | --- | --- |
@@ -74,7 +84,7 @@ The production site is generated in `dist/`.
 | `npm run preview` | Preview the production build locally. |
 | `npm run astro -- <command>` | Run an Astro CLI command. |
 
-## Adding documentation
+## 📝 Add documentation
 
 Create `.md` or `.mdx` pages under `src/content/docs/`. Starlight turns these files into documentation routes. For example:
 
@@ -87,9 +97,9 @@ src/content/docs/
     └── configuration.md
 ```
 
-Update the sidebar in `astro.config.mjs` when you add or reorganize navigation. Put images imported by documentation in `src/assets/`; place files that should be served directly in `public/`.
+Update the sidebar in `astro.config.mjs` when adding or reorganizing navigation. Put imported images in `src/assets/`; place files that should be served directly in `public/`.
 
-## Learn more
+## 📚 Learn more
 
 - [Astro documentation](https://docs.astro.build/)
 - [Starlight documentation](https://starlight.astro.build/)
@@ -97,4 +107,14 @@ Update the sidebar in `astro.config.mjs` when you add or reorganize navigation. 
 
 ## License
 
-No license is currently specified in this repository. Add a `LICENSE` file if you want to make reuse terms explicit.
+No license is currently specified. Add a `LICENSE` file if you want to make reuse terms explicit.
+
+---
+
+<div align="center">
+
+Made with **Astro + Starlight** · [View the repository](https://github.com/saravanavel07/My-project-4)
+
+</div>
+
+> **Animation note:** GitHub README rendering does not run custom CSS or JavaScript, so true live particle effects and glass-blur styling cannot be applied directly to the page. This README uses an animated banner and original technology logos for a lively, glossy-inspired presentation instead.
